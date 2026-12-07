@@ -1,0 +1,199 @@
+
+/* GENERAL DESIGN */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: #123c69;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 27px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f4a261;
+}
+
+/* HOME PAGE */
+.hero {
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1400");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* SEARCH BOX */
+.search {
+    margin-top: 30px;
+}
+
+.search input {
+    padding: 15px;
+    width: 300px;
+    border: none;
+    border-radius: 7px;
+    outline: none;
+}
+
+/* BUTTON */
+button {
+    background: #f4a261;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #e76f51;
+}
+
+/* HOUSE SECTION */
+#houses {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+#houses h2 {
+    font-size: 32px;
+    color: #123c69;
+    margin-bottom: 35px;
+}
+
+/* HOUSE CARDS */
+.house-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.house-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    transition: transform .3s;
+}
+
+.house-card:hover {
+    transform: translateY(-8px);
+}
+
+.house-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.details {
+    padding: 20px;
+    text-align: left;
+}
+
+.details h3 {
+    margin-bottom: 12px;
+}
+
+.details p {
+    margin-bottom: 12px;
+    color: #666;
+}
+
+.price {
+    color: #e76f51;
+}
+
+.details button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* ABOUT & CONTACT */
+#about, #contact {
+    padding: 55px 7%;
+    text-align: center;
+}
+
+#about h2, #contact h2 {
+    color: #123c69;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #123c69;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .search input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .house-container {
+        grid-template-columns: 1fr;
+    }
+}
